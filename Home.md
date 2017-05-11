@@ -2,19 +2,19 @@ Script to enable default alarms for "Completeness" report:
 
 ```sql
 INSERT INTO Alarm(
-      [NodeID],
-      [TagName],
-      [SignalID],
-      [AssociatedMeasurementID],
-      [Description],
-      [Severity],
-      [Operation],
-      [SetPoint],
-      [Tolerance],
-      [Delay],
-      [Hysteresis],
-      [LoadOrder],
-      [Enabled])
+      NodeID,
+      TagName,
+      SignalID,
+      AssociatedMeasurementID,
+      Description,
+      Severity,
+      Operation,
+      SetPoint,
+      Tolerance,
+      Delay,
+      Hysteresis,
+      LoadOrder,
+      Enabled)
 SELECT
     (SELECT ID FROM Node) AS NodeID,
     'AL-' + 
